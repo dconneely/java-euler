@@ -1,1 +1,1 @@
-rootProject.name = "play-jeuler"
+rootProject.name = "jeuler"
