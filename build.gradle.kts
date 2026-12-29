@@ -26,10 +26,6 @@ tasks.test {
     useJUnitPlatform()
 }
 
-tasks.jar {
-    archiveFileName = "euler.jar"
-}
-
 spotless {
     java {
         googleJavaFormat()
