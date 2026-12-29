@@ -1,4 +1,4 @@
-package com.davidconneely.jeuler.p001;
+package com.davidconneely.euler.p001;
 
 import java.util.stream.IntStream;
 

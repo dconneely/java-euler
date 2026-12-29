@@ -1,4 +1,4 @@
-package com.davidconneely.jeuler.p004;
+package com.davidconneely.euler.p004;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

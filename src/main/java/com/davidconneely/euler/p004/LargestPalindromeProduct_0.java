@@ -1,4 +1,4 @@
-package com.davidconneely.jeuler.p004;
+package com.davidconneely.euler.p004;
 
 public class LargestPalindromeProduct_0 {
 

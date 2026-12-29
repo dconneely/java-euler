@@ -1,4 +1,4 @@
-package com.davidconneely.jeuler.p003;
+package com.davidconneely.euler.p003;
 
 /**
  * -

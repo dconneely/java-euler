@@ -1,1 +1,1 @@
-rootProject.name = "jeuler"
+rootProject.name = "java-euler"

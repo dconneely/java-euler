@@ -27,7 +27,7 @@ tasks.test {
 }
 
 tasks.jar {
-    archiveBaseName = "jeuler"
+    archiveBaseName = "java-euler"
 }
 
 spotless {
