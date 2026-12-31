@@ -25,7 +25,7 @@ public class LargestPrimeFactor_0 {
     if (n < 0) {
       n = -n;
     }
-    // can't factorize 0 or 1 (or -1).
+    // can't factorise 0 or 1 (or -1).
     if (n < 2) {
       return 0;
     }
